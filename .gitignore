@@ -1,0 +1,22 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.db
+*.db-shm
+*.db-wal
+*.bak
+*.backup
+*.log
+.cache/
+.pytest_cache/
+.vscode/
+.idea/
+
+# Development backups
+app.py.*
+install_*.ps1
+README_REBUILD.md
+README_UI_REBUILD.txt
+README_FAST_SCAN.md

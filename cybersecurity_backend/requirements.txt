@@ -1,0 +1,2 @@
+# Prototype intentionally uses Python standard library only.
+# PySide6 belongs to the frontend, not this backend.

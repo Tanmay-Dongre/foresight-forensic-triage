@@ -1,0 +1,6 @@
+Flask>=3.0,<4
+pefile>=2024.8.26
+joblib>=1.4
+scikit-learn>=1.5
+lightgbm>=4.5
+thrember
